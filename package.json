@@ -1,0 +1,12 @@
+{
+  "name": "secret-santa-sorted",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test backend/test/*.test.mjs",
+    "api": "DDB_ENDPOINT=http://localhost:8000 node backend/local-server.mjs",
+    "web": "npm --prefix frontend run dev",
+    "seed": "node scripts/seed.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}
